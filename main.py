@@ -9,9 +9,13 @@ Revision 2 (real quality round): "took notes, and got thanked" became
 "took great notes, even got thanked" to raise the dream's stakes, and
 the flat ending "In a taxi now" became the concrete punchline
 "Taxi booked, pillow fired" so the last word sticks.
+Revision 3 (independent QC, 2026-12-17): "I dreamed I made the 8 a.m.
+meeting, took great notes" tightened to "I dreamed the whole 8 a.m.
+meeting: great notes" — same gag, flustered-text fragments, 6 fewer
+characters, punchline still last.
 """
 
-ENTRY = 'Sorry boss — I dreamed I made the 8 a.m. meeting, took great notes, even got thanked. Woke at 10:02 hugging my pillow like a laptop. Taxi booked, pillow fired.'
+ENTRY = 'Sorry boss — I dreamed the whole 8 a.m. meeting: great notes, even got thanked. Woke at 10:02 hugging my pillow like a laptop. Taxi booked, pillow fired.'
 GATE_MAX = 180
 
 
